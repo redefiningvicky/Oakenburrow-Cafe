@@ -62,7 +62,7 @@ The project brings together the comfort of a neighborhood cafe, storybook woodla
     </a>
   </li>
     <li>
-      Heartfelt experience as a guest.
+      Heartfelt experiences and observations as a guest.
     </a>
   </li>
 </ul>
